@@ -27,6 +27,7 @@ jobs:
         name: Build Mission Control page
         run: make site report
       - name: Upload mission report
+        uses: actions/upload-artifact@v4
         with:
           name: mission-report
           if-no-files-found: error
