@@ -24,8 +24,8 @@ jobs:
         run: make test
       - name: Validate mission data
         run: make check-data
-      #- name: Build site
-      #  run: make site
+        name: Build Mission Control page
+        run: male site report
       - name: Upload mission report
         with:
           name: mission-report
