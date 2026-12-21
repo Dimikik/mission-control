@@ -25,7 +25,7 @@ jobs:
       - name: Validate mission data
         run: make check-data
         name: Build Mission Control page
-        run: male site report
+        run: make site report
       - name: Upload mission report
         with:
           name: mission-report
